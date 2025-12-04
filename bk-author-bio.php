@@ -21,6 +21,8 @@ class bk_plugin_init{
 
         function add_bio_field($methods){
             $methods['linkedin'] = __('Linkedin');
+            $methods['facebook'] = __('Facebook');
+            $methods['Youtube'] = __('Youtube');
 
             return $methods;
         }
